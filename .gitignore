@@ -1,0 +1,34 @@
+# --- Python / Django ---
+*.py[cod]
+*$py.class
+__pycache__/
+.Python
+env/
+venv/
+.env
+db.sqlite3
+/static/
+/media/
+.ipynb_checkpoints/
+
+# --- JavaScript / React ---
+node_modules/
+dist/
+build/
+.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.prettiercache
+
+# --- Editors & OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Deployment / Bundlers ---
+pip-log.txt
+pip-delete-this-directory.txt
+*.bak
+*.swp
